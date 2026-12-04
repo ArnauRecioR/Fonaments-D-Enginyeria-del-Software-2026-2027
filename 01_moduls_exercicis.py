@@ -15,11 +15,11 @@ y = 4.0
 import math as matematiques
 def main():
     
-    print("Exercici 1")
-    x = 3.0
-    y = 4.0
-    print(matematiques.sqrt(x * x + y * y))  
-    print(matematiques.sqrt(0.0 * 0.0 + 0.0 * 0.0))  
+print("Exercici 1")
+x = 3.0
+y = 4.0
+print(matematiques.sqrt(x * x + y * y))  
+print(matematiques.sqrt(0.0 * 0.0 + 0.0 * 0.0))  
 
 # Exercici 2 - Bàsic. Conversions reutilitzables
 # Importa conversions amb l'àlies conv i utilitza les seves funcions.
@@ -32,17 +32,17 @@ tensions_mv = [0, 3300, 5000]
 # TODO: obtén i mostra dues llistes amb les conversions.
 import conversions as conv
 
-    print("Exercici 2")
-    temperatures = [-10.0, 0.0, 25.0]
-    tensions_mv = [0, 3300, 5000]
-    temperatures_k = []
-    for temperatura in temperatures:
+print("Exercici 2")
+temperatures = [-10.0, 0.0, 25.0]
+tensions_mv = [0, 3300, 5000]
+temperatures_k = []
+for temperatura in temperatures:
         temperatures_k.append(conv.celsius_a_kelvin(temperatura))
-    tensions_v = []
-    for tensio in tensions_mv:
+tensions_v = []
+for tensio in tensions_mv:
         tensions_v.append(conv.milivolts_a_volts(tensio))
-    print(temperatures_k)  
-    print(tensions_v) 
+print(temperatures_k)  
+print(tensions_v) 
 
 # Exercici 3 - Intermedi. Resum d'una xarxa de sensors
 # Importa únicament mitjana del mòdul sensors.
@@ -52,12 +52,12 @@ import conversions as conv
 dades = {"T1": [20.0, 22.0], "T2": [18.0], "T3": []}
 # TODO: reutilitza la funció importada per a cada sensor.
 from sensors import mitjana
- print("Exercici 3")
-    dades = {"T1": [20.0, 22.0], "T2": [18.0], "T3": []}
-    mitjanes = {}
-    for identificador, lectures in dades.items():
+print("Exercici 3")
+dades = {"T1": [20.0, 22.0], "T2": [18.0], "T3": []}
+mitjanes = {}
+for identificador, lectures in dades.items():
         mitjanes[identificador] = mitjana(lectures)
-    print(mitjanes) 
+print(mitjanes) 
 
 # Exercici 4 - Repte opcional. Un programa reutilitzable
 # Defineix informe_sensor(nom, lectures) que retorni un diccionari amb
@@ -70,9 +70,9 @@ from sensors import mitjana
 # Protegeix TOTES les demostracions del fitxer amb __name__ == '__main__'.
 # En importar el fitxer no s'ha de mostrar cap sortida.
 # TODO: reorganitza les demostracions dels exercicis 1–3 dins de main().
- print("Exercici 4")
-    print(informe_sensor("T1", [20.0, 22.0]))
-    print(informe_sensor("T0", []))
+print("Exercici 4")
+print(informe_sensor("T1", [20.0, 22.0]))
+print(informe_sensor("T0", []))
 
 
 if __name__ == "__main__":
