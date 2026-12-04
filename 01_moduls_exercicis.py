@@ -14,7 +14,7 @@ y = 4.0
 # TODO: escriu les importacions i els càlculs.
 import math as matematiques
 def main():
-    """Executa les demostracions dels quatre exercicis."""
+    
     print("Exercici 1")
     x = 3.0
     y = 4.0
