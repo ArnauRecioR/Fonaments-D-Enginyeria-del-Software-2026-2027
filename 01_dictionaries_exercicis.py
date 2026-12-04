@@ -7,7 +7,7 @@
 # (aquesta última, una llista amb tres assignatures). Imprimeix-lo.
 print("\nExercici 1:")
 estudiant = {
-  "nom": "Anna",
+  "nom": "Arnau",
   "edat": 19,
   "assignatures": ["FES", "Matemàtiques", "Física"]
 }
